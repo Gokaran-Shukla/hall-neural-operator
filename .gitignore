@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+.ipynb_checkpoints/
+.DS_Store
+# results live in $MLSTORE, not in git
+mlstore_data/
+*.h5
+slurm-*.out
+envcheck_*.out
