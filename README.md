@@ -28,3 +28,9 @@ conda activate mlpapers
 pip install "git+https://github.com/Gokaran-Shukla/bayes-barrier-transport#subdirectory=common/mlstore"
 export MLSTORE=/ibex/user/shuklagn/mlstore
 ```
+
+## Author
+
+**Gokaran Shukla** — computational condensed matter physicist
+
+[GitHub](https://github.com/Gokaran-Shukla) · [Website](https://gokaran-shukla.github.io) · [Google Scholar](https://scholar.google.com/citations?user=ChR9ktYAAAAJ) · [ORCID](https://orcid.org/0000-0001-9332-3332)
