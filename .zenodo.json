@@ -1,0 +1,18 @@
+{
+  "title": "hall-neural-operator",
+  "upload_type": "software",
+  "description": "Learning the orbital Hall response: a neural-operator surrogate for high-throughput orbitronics screening. Learns spin and orbital Hall conductivity spectra σ(E_F) from Wannier-level inputs.",
+  "creators": [
+    {
+      "name": "Shukla, Gokaran",
+      "orcid": "0000-0001-9332-3332",
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Gokaran-Shukla/hall-neural-operator",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "hall-neural-operator"
+abstract: "Learning the orbital Hall response: a neural-operator surrogate for high-throughput orbitronics screening. Learns spin and orbital Hall conductivity spectra σ(E_F) from Wannier-level inputs."
+authors:
+  - family-names: Shukla
+    given-names: Gokaran
+    orcid: "https://orcid.org/0000-0001-9332-3332"
+repository-code: "https://github.com/Gokaran-Shukla/hall-neural-operator"
